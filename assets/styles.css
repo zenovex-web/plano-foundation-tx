@@ -52,14 +52,14 @@
    Sites #2-#16 keep this exact layout and only change these brand tokens,
    the logo mark, copy, and trade-appropriate photography. */
 :root {
-  \g<1>#1e40af;        /* trust color: links, icons, eyebrows */
-  \g<1>#1d4ed8; /* hover / focus rings */
-  \g<1>#eff6ff;   /* tinted backgrounds */
-  \g<1>#dbeafe;
-  \g<1>#93c5fd;/* accent text on the dark hero */
-  \g<1>#ea580c;         /* action color: primary buttons */
-  \g<1>#c2410c;
-  \g<1>#0f172a;           /* hero overlay, footer, headings */
+  --brand-primary: #1e40af;        /* trust color: links, icons, eyebrows */
+  --brand-primary-strong: #1d4ed8; /* hover / focus rings */
+  --brand-primary-soft: #eff6ff;   /* tinted backgrounds */
+  --brand-primary-soft-border: #dbeafe;
+  --brand-primary-on-dark: #93c5fd;/* accent text on the dark hero */
+  --brand-accent: #ea580c;         /* action color: primary buttons */
+  --brand-accent-hover: #c2410c;
+  --brand-dark: #0f172a;           /* hero overlay, footer, headings */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -593,7 +593,6 @@ ol.steps-numbered li::before { content: counter(docstep); position: absolute; le
 .guide-article table { min-width: 0; table-layout: auto; }
 .guide-article th { white-space: normal; }
 .guide-article th, .guide-article td { padding: 13px 14px; font-size: 0.93rem; }
-
 
 /* ---------- Wave 2 compatibility aliases ---------- */
 .section.section-alt { background: var(--slate-50); border-top: 1px solid var(--slate-200); border-bottom: 1px solid var(--slate-200); }
